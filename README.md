@@ -5,9 +5,9 @@
 | ![License](https://img.shields.io/github/license/vr-ski/TFTPRouterFlasher) |
 | ![Repo Size](https://img.shields.io/github/repo-size/vr-ski/TFTPRouterFlasher) |
 | ![Supported Python versions](https://img.shields.io/pypi/pyversions/tftp-router-flasher) |
-| ![CD](https://github.com/vr-ski/TFTPRouterFlasher/actions/workflows/reusable-cd-dev.yml/badge.svg) |
+| [![CD](https://github.com/vr-ski/TFTPRouterFlasher/actions/workflows/release.yml/badge.svg)](https://github.com/vr-ski/TFTPRouterFlasher/actions/workflows/release.yml) |
 | ![Security Scan](https://github.com/vr-ski/TFTPRouterFlasher/actions/workflows/schedule-security.yml/badge.svg) |
-| ![CI](https://github.com/vr-ski/TFTPRouterFlasher/actions/workflows/reusable-ci.yml/badge.svg) |
+| [![Main Workflow](https://github.com/vr-ski/TFTPRouterFlasher/actions/workflows/main-workflow.yml/badge.svg)](https://github.com/vr-ski/TFTPRouterFlasher/actions/workflows/main-workflow.yml) |
 | ![Coverage](https://img.shields.io/codecov/c/github/vr-ski/TFTPRouterFlasher) |
 **TFTP Router Flasher** is a cross-platform command-line tool for flashing firmware to routers using the TFTP protocol. It is designed to assist in firmware recovery for routers that support TFTP-based rescue modes, such as many ASUS RT-series models.
 
